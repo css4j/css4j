@@ -13,6 +13,7 @@ plugins {
 	id 'java-library'
 	id 'maven-publish'
 	id 'signing'
+	id 'dev.sigstore.sign' version "${sigstoreVersion}"
 	id 'checkstyle'
 	id 'jacoco'
 }
