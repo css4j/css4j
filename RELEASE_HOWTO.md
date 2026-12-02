@@ -155,10 +155,9 @@ You should now have the `css4j-6.2.1.sha1`, `css4j-6.2.1.sha256`,
 If the changes to the `css4j.github.io` repo look correct, commit them as
 "Digests for css4j 6.2.1 zip distribution" or similar but do not push yet.
 
-13) Sign the main _jar_ file and the Zip distribution with `cosign`.
+13) Sign the Zip distribution with `cosign`.
 
 ```shell
-cosign sign-blob css4j-6.2.1/jar/css4j-6.2.1.jar --bundle css4j-6.2.1-jar-cosign.bundle
 cosign sign-blob css4j-6.2.1.zip --bundle css4j-6.2.1-zip-cosign.bundle
 ```
 
